@@ -1,6 +1,6 @@
 import { useState, useRef, useEffect, useCallback } from 'react'
 
-const API = ''
+const API = import.meta.env.VITE_BACKEND_URL || ''
 
 // ── Utility ───────────────────────────────────────────────────────────────────
 
